@@ -43,7 +43,7 @@ jobs:
       image: alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
     env:
       SCAP_SECURITY_GUIDE_VERSION: "0.1.83"
-      WOLFI_STIG_VERSION: "3.2.18"
+      WOLFI_STIG_VERSION: "3.2.20"
       SSG_DIR: "ssg"
       TOOL: "openscap"
       OUTPUT_NAME: "openscap-results"
